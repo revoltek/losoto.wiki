@@ -6,6 +6,7 @@ Version 2.0 of losoto is a substantial rewriting of the code, changes includes:
 * Operations can now be called directly from python.
 * Clearer parset file (not backward compatible!).
 * Cleaner and faster H5parm API.
+* The dependence on lofar specific software is removed.
 
 The structure of the h5parm is the same, therefore the compatibility with h5parm generated with older versions is assured.
 
