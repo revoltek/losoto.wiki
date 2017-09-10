@@ -2,5 +2,11 @@ Welcome to the losoto wiki!
 
 # News
 
-Version 2.0 of losoto has many new features:
-* operations can be called directly from python with
+Version 2.0 of losoto is a substantial rewriting of the code, changes includes:
+* Operations can now be called directly from python.
+* Clearer parset file (not backward compatible!).
+* Cleaner and faster H5parm API.
+
+The structure of the h5parm is the same, therefore the compatibility with h5parm generated with older versions is assured.
+
+
