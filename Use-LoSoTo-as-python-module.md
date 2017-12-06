@@ -13,5 +13,5 @@ soltab = openSoltab('file.h5', address='solset000/soltab000') # equivalent
 
 # then run an operation
 from losoto.operations import clip
-clip(soltab, axesToClip='amp')
+clip.run(soltab, axesToClip='amp')
 ```
