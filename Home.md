@@ -10,6 +10,8 @@ Version 2.0 of losoto is a substantial rewriting of the code, changes includes:
 
 The structure of the h5parm is the same, therefore the compatibility with h5parm generated with older versions is assured.
 
+# Images
+
 An example of phase solution plot:
 ![](https://github.com/revoltek/losoto/blob/master/docs/solph.png)
 
