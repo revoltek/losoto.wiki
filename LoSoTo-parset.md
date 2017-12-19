@@ -15,7 +15,7 @@ option3 = a,b,c
 operation = FLAG
 option1 = False
 ```
-
+## Parameters
 Parameters in LoSoTo parsets are of different types:
 
 * Integer: simple integers as `3`.
