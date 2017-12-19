@@ -6,4 +6,4 @@ Parameters in LoSoTo parsets are of different types:
 * String: may or may not be included within `'` or `"`.
 * Arrays: is a list of comma-separated values. May or may not be included within `[]`. Arrays can be of integers, floats, booleans, or strings.
 
-Everything before the "=" is case INsensitive.
+Everything before the "=" is **not** case sensitive.
