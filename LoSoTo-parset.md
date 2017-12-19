@@ -3,6 +3,7 @@ A parset in losoto is a list of parameters divided into steps. At the beginning 
 Example:
 ```
 Ncpu = 10
+ant = RS*
 
 [step1]
 operation = PLOT
