@@ -1,3 +1,20 @@
+A parset in losoto is a list of parameters divided into steps. At the beginning of the parset there are parameters not included into any step and they are global values, usually these are selections criteria and the number of CPUs for the multi-thread operations.
+
+Example:
+```
+Ncpu = 10
+
+[step1]
+operation = PLOT
+option1 = xxx
+option2 = 3
+option3 = a,b,c
+
+[step2]
+operation = FLAG
+option1 = False
+```
+
 Parameters in LoSoTo parsets are of different types:
 
 * Integer: simple integers as `3`.
