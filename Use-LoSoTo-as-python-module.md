@@ -1,4 +1,4 @@
-This is an example on how to use the operation "clip". Note that the parameters for the clip operation are the same one can select in the parset.
+This is an example on how to use the operation "clip". Note that the parameters for the clip operation are the same one can select in the parset (note that in python they are case sensitive).
 
 ```
 # first open a soltab
