@@ -2,7 +2,7 @@ Welcome to the losoto wiki!
 
 # News
 
-Version 2.0 of losoto is a substantial rewriting of the code, changes includes:
+Version 2.0 of losoto is a substantial rewriting of the code, changes include:
 * Operations can now be called directly from python ([see here](https://github.com/revoltek/losoto/wiki/Use-LoSoTo-as-python-module)).
 * Clearer parset file (not backward compatible! [See here](https://github.com/revoltek/losoto/wiki/LoSoTo-parset)).
 * Cleaner and faster H5parm API.
