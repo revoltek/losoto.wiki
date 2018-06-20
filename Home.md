@@ -1,5 +1,7 @@
 Welcome to the losoto wiki!
 
+Doc on the API is [here](http://revoltek.github.io/losoto/losoto.html).
+
 # News
 
 Version 2.0 of losoto is a substantial rewriting of the code, changes include:
