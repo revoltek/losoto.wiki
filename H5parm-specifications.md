@@ -26,8 +26,9 @@ larger than the physically available memory, as long as there is enough disk spa
 * The values CArray can support “holes” (solves point 3) storing a NaN inside. This must be taken into account when using these values.
 
 # Default values
-Names for some standard solution-types for solution-tables: amplitude, phase, rotation, RM, clock, TEC  
-Names for some standard axes and Carrays:  
+Names for some standard solution-types for solution-tables: amplitude, phase, rotation, rotationmeasure, clock, TEC  
+Names for some standard axes and Carrays:
+
 Name Type Example of array  
 time (s) - float64 - [4.867e+09, 4.868e+09, 4.869e+09]  
 freq (Hz) - float64 - [120e6,122e6,130e6...]  
@@ -40,6 +41,9 @@ weight (0 = flagged) - float32 [from 0 to 1] - [0,1,0.9,0.7,1,0]
 Some node names can be user-defined (solution-set, solution-tables), if the user does not provide a name then this standard is used:
 * solution-set names: sol### where ### is the smallest available integer between 000 and 999 (e.g. sol000, sol001, sol002...)
 * solution-tables names: soltype### where ### is the smallest available integer between 000 and 999 (e.g. aplitudes000, amplitudes001, phases000, RM000...)
+
+### Flags:
+All data==nan are considered flagged (they can also have weight!=0, e.g. when the solver didn't converge because of a bed model, but data are good). All data (also data!=nan) with weight==0 are considered flagged too.
 
 # Example of a H5parm file structure
 % solution-set name, can be user-defined  
